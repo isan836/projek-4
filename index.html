@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>To-Do List</h1>
+
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Masukkan nama tugas..." autocomplete="off" required>
+      <button type="submit" id="add-btn">Tambah</button>
+    </form>
+
+    <ul id="todo-list"></ul>
+
+    <button type="button" id="clear-btn" hidden>Hapus Semua</button>
+
+    <p id="empty-message">Belum ada tugas. Tambahkan tugas baru!</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
